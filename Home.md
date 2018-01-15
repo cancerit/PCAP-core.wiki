@@ -5,5 +5,10 @@ The original intent of this project is to support the [ICGC](http://www.icgc.org
 The codebase has been cleaned up to remove any code specific to the legacy project.
 
 ## Scripts/programs
+
 * [Generic](Scripts-Generic)
 * [Reference Implementations](Scripts-Reference-implementations)
+
+## File formats
+
+* [groupinfo.yaml](File-formats-groupinfo-yaml)
