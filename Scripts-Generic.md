@@ -12,3 +12,9 @@ Generate BigWig file from BAM/CRAM, parallel processing where possible.  This us
 
 ### diff_bams (c)
 Compares 2 BAM files at the record level.  Checks stable elements of the header are matched (SQ entries and order) skips potentially unstable header items (PG may have different file paths etc.).  Each read is compared for mapping and flag info.  You are optionally able to skip reads with poor MAPQ values as these can be volatile.
+
+### mismatchQc
+Applies the mismatch QC (QC vendor fail flag and additional mismatchQC tag YES) to reads failing mismatchQC
+
+### mmFlagmodifier
+Removes or reinstates the  QC vendor fail flag from a bam/cram file in the presence of the mismatch QC fail tag
