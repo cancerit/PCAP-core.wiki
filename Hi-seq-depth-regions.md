@@ -1,6 +1,6 @@
 It is known that various regions of any genome have a tendency to attract more than the anticipated fraction of sequencing reads.  For Human GRCh37/hg19 UCGC have a `Mapping and Sequencing -> Hi Seq Depth` table generated from short read sequences and ChIP-seq assays.
 
-Unfortunately this doesn't translate to other species or event the later builds of human.
+Unfortunately this doesn't translate to other species or even the later builds of human.
 
 Here we provide some guidance how you can generate similar information to prevent analysis of computationally intensive low value regions.
 
